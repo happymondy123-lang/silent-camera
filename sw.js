@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'silent-camera-shell-v1';
+const CACHE = 'silent-camera-shell-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './sw.js', './apple-touch-icon.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
